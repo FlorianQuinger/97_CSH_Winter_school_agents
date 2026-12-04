@@ -1,0 +1,13 @@
+{
+  "name": "Isolated Agent Sandbox",
+  "image": "mcr.microsoft.com/devcontainers/base:ubuntu",
+  "remoteUser": "vscode",
+  "customizations": {
+    "vscode": {
+      "settings": {
+        "chat.agent.sandbox.enabled": "off"
+      },
+      "extensions": []
+    }
+  }
+}

@@ -1,0 +1,33 @@
+# Secrets & Credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets.json
+credentials.json
+
+# Dependencies & Virtual Environments
+node_modules/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Build & Compiled Outputs
+dist/
+build/
+out/
+*.exe
+*.o
+
+# Logs & Temporary Files
+*.log
+tmp/
+*.tmp
+.cache/
+
+# Windows / WSL2 & OS / Editor Metadata
+.DS_Store
+Thumbs.db
+.vscode/*.log
